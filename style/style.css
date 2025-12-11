@@ -1,0 +1,123 @@
+:root {
+    --text-color: #1a1c20;
+    --link-color: #4a76ee;
+    --background-color: #eeeff1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+} 
+
+a {
+    text-decoration: none;
+}
+
+/* OUTLINE BUTTONS */
+.btn-outline {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 2px solid var(--link-color);
+    border-radius: 6px;
+    transition: 0.15s;
+}
+
+.btn-outline:hover {
+    border-color: var(--text-color);
+    color: var(--text-color);
+}
+
+/* SKILLS CARDS */
+.cells .cell {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+    width: 190px;
+    padding: 12px 18px;
+    margin: 10px;
+
+    border: 1.5px solid #d0d0d0;
+    border-radius: 8px;
+    background: white;
+}
+
+.cells .cell img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* PROJECT GRID */
+.project-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* PROJECT CARD */
+.project-card {
+    display: flex; 
+    flex-direction: column; 
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.12);
+    transition: 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+/* PROJECT CARD IMAGE */
+.project-card img {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover; 
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+/* PROJECT CARD TITLE & DESCRIPTION */
+.project-card h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.project-card p {
+    color: #666;
+    flex-grow: 1; 
+    margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-section img {
+        width: 260px !important;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
